@@ -13,3 +13,9 @@ Casa 00008, Vigília, R1 — construção em revisão. Entrada: [recepção](REA
 - [Carteira e cronograma](gestao/PACOTES_CRONOGRAMA_R1.md)
 - [Protocolo candidato](gestao/PROTOCOLO_LOCAL_R1.md)
 Os lares não são categorias excludentes. Ninguém deve registrar convicção privada para participar. Nenhum templo foi criado; ingresso documental não concede permissão técnica. O repositório é privado. O acolhimento a todos não altera ACL nem implica acesso público.
+
+## Caminhos de participação — R03
+- [Portaria local](portaria/README.md) — entrada e retorno sem burocracia desnecessária.
+- [Ficha reutilizável de pauta](praca/FICHA_DE_PAUTA.md) — contribuição e contraditório.
+- [Ponte viva local](gestao/PONTE_VIVA_R1.md) — reentrada e continuidade.
+- [Estudo de custódia entre pares](academia/CUSTODIA_ENTRE_PARES_R1.md) — proposta e laboratório sintético.
