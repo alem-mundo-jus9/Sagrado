@@ -1,0 +1,2 @@
+# Lar dos escribas
+Preservar original, autor, data, versão, fonte e contexto; separar citação, transcrição, interpretação, hipótese, erro e retificação. Não atribuir palavras a quem não as pronunciou; corrigir por adendo, sem apagar o original. Consentimento e classificação precedem a publicação. O relato de uma crença não constitui confirmação factual de seu conteúdo. [Voltar ao mapa](../../MAPA.md).

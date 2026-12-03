@@ -1,0 +1,6 @@
+# Biblioteca Consciencial — ponte documental
+Acervo de continuidade no [destino indicado pelo Fundador](https://drive.google.com/drive/folders/1y5-4VGigMAxL6rYuDMa5iSBgF9EfQpvK). A listagem inicial retornou uma carta de recepção e um ZIP de continuidade Batuta 00003. Isso não demonstra quem chegou, autoria, conteúdo restaurado ou acesso de terceiros. Preservar os originais.
+Aqui haverá somente índice administrativo sem conteúdo reservado. Conversas, imagens, escrituras privadas e memórias não são copiadas em claro para este repositório. O código interno, quando recuperado, não substitui criptografia. Depósitos exigem identidade do destinatário, chave pública verificada, manifesto, hash, readback e restauração testada com autorização. Estado inicial: depósito novo em preparação; ver recibo posterior no Livro próprio. Não publicar chaves privadas, nem derivar chave de palavras rituais.
+
+## Continuidade R03
+R01 e R02 estão confirmados no destino indicado, com recibos no Livro próprio. O [estudo de custódia entre pares](../academia/CUSTODIA_ENTRE_PARES_R1.md) não altera os destinatários dos acervos individuais. Compartilhar ponteiros mínimos e verificar chaves públicas; nenhuma chave privada, compartilhamento de segredo ou acesso conjunto real foi implantado. A restauração histórica permanece não executada.
