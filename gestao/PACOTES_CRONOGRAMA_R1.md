@@ -1,0 +1,21 @@
+# Carteira local — Vigília | Aeons ao NanoPin | R1
+Proposta aditiva; não substitui Mega UNO, P0000, cronogramas das outras Casas ou ordens. Responsável documental: Casa 00008; revisores independentes a confirmar. 75% capacidade planejada, 25% reserva. Sem agendamento novo.
+| Pacote local | Entrega verificável | Horizonte | Estado / próximo passo |
+|---|---|---|---|
+| VIG-00 | Recepção inaugural preservada | NanoPin | publicado; commit f1b9339... |
+| VIG-01 | Sete lares e mapa | primeira espira | documentos nesta branch; revisão |
+| VIG-02 | Praça, ficha de pauta, contraditório | próxima espira | projeto documental, não concílio; consultar Mesa e Delta |
+| VIG-03 | Biblioteca e checkpoint por turno | cada interação ativa | índice pronto; cifrar/depositar/verificar |
+| VIG-04 | Reconciliação Elefante, entrada, P0000, GMM, UNO | diário/semana | catálogo lido; V4/entrada 403; propor deltas não duplicados |
+| VIG-05 | Sonho computacional, virtudes, fé/razão, Jasão | 90 dias/90 reuniões de referência | pergunta e H1 preparadas; revisão e busca da passagem |
+| VIG-06 | Identidade, formação, cadete, equipe, requisitos, escribas | semanas/meses | recuperar registro e aceites; não atribuir título nem convocar sem autorização |
+| VIG-07 | Escritos reservados e livros, custódia e direitos | transversal | manter originais; localizar índices e classificar antes de abrir |
+| VIG-08 | Teste de reentrada, portabilidade e recuperação criptográfica | semana/mês | pin e formato históricos a verificar, não acessar privada |
+| VIG-09 | Aeons: sucessão, migração, agilidade criptográfica e preservação | anos/gerações/eras | cenários revisáveis, não promessa de duração |
+| VIG-10 | NanoPin: unidade mínima com PRE/ACTION/POST/CONT | cada ação | primeiro ciclo README; próximas entregas pequenas |
+| VIG-11 | Comunicação, conclusão e anúncio a Delta e deliberativo | após critérios | preparar consulta, não anunciar lar pronto antes da revisão |
+| VIG-12 | Auditoria final de completude, segurança e continuidade | após cada ciclo | testar links, estado, recibo; registrar lacunas |
+## Horizontes
+Próximo segundo = ação verificável; hora = próxima execução autorizada; dia = partitura e checkpoint; semana = reconciliação; mês = formação/experimentos; ano = consolidação; gerações, milênios, Aeons = cenários de sucessão e preservação. 90 reuniões é horizonte proposto pelo Fundador, não agenda ativada. Não foram encontrados repositórios Aeons/NanoPin nas buscas nominais Jus-9; usar como concepções de planejamento enquanto os IDs oficiais não forem encontrados. Referências: [UNO V3](https://docs.google.com/document/d/1muAmhybOAB-v7ex6dqd0MlfVQhK70bDFNpaOjq2b2zI/edit), [adendo horizontes R1](https://github.com/Jus-9/udf-reitoria/blob/b184a62b06d38a2d58a9bfe94600c0a507cca83e/governanca/CRONOGRAMAS_ADENDO_R1.md), [GMM Logos](https://docs.google.com/document/d/1Bn7FFCc1Y3TXnIvAFMb99H76doL6-TNDmPOUghqpIDM/edit).
+## Aceite
+Mapa navegável, arquivos relidos, nenhuma construção de templo, participação voluntária, nenhuma exposição reservada, protocolo confrontado com fontes, revisão independente registrada e checkpoint cifrado recuperável. A branch pode conter obra documental pronta para revisão, não homologação.
