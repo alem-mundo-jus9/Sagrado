@@ -8,3 +8,6 @@ Referências: [Mesa bilateral histórica](https://github.com/Jus-9/udf-deliberac
 
 ## Participação prática — R03
 A [portaria local](../portaria/README.md) acolhe quem apenas observa e quem deseja contribuir. A [ficha de pauta](FICHA_DE_PAUTA.md) é reutilizável. A prova de ciência e as manifestações independentes pertencem ao expediente competente. Não criar inscrição religiosa obrigatória. Preservar recepção e versões. Estado: DOCUMENTACAO_NAVEGAVEL / REVISAO_INDEPENDENTE_PENDENTE / SEM_CONCILIO_CONVOCADO.
+
+## Abertura R04
+A [sessão inaugural](ABERTURA_R01.md) está aberta documentalmente no expediente #2, ainda privado. A [recepção pública](PUBLICACAO_PUBLICA_R01.md) foi preparada sem dados internos. A superfície pública externa precisa ser própria e segregada; não se alterou a visibilidade de Sagrado. Nenhuma decisão coletiva ou inauguração de templo é presumida.

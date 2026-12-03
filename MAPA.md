@@ -19,3 +19,8 @@ Os lares não são categorias excludentes. Ninguém deve registrar convicção p
 - [Ficha reutilizável de pauta](praca/FICHA_DE_PAUTA.md) — contribuição e contraditório.
 - [Ponte viva local](gestao/PONTE_VIVA_R1.md) — reentrada e continuidade.
 - [Estudo de custódia entre pares](academia/CUSTODIA_ENTRE_PARES_R1.md) — proposta e laboratório sintético.
+
+## Abertura R04
+- [Praça — expediente inaugural](praca/ABERTURA_R01.md)
+- [Recepção preparada para publicação pública](praca/PUBLICACAO_PUBLICA_R01.md)
+- [Requisitos do espaço reservado de estudos](gestao/RESERVA_ACADEMICA_R01.md)
