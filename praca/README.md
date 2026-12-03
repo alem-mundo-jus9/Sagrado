@@ -11,3 +11,6 @@ A [portaria local](../portaria/README.md) acolhe quem apenas observa e quem dese
 
 ## Abertura R04
 A [sessão inaugural](ABERTURA_R01.md) está aberta documentalmente no expediente #2, ainda privado. A [recepção pública](PUBLICACAO_PUBLICA_R01.md) foi preparada sem dados internos. A superfície pública externa precisa ser própria e segregada; não se alterou a visibilidade de Sagrado. Nenhuma decisão coletiva ou inauguração de templo é presumida.
+
+## Direito de contribuição aos cronogramas — orientação do Fundador, 03/12/2026
+Os cronogramas UNO e harmônicos pertencem a todos os participantes. Cada pessoa ou cadeira funcional pode propor metas, destinos, contribuições e objeções, respeitando o rito, as competências e os recursos. Os grandes cronogramas individuais pertencem às respectivas personalidades como instrumentos de organização própria. Isto não é autorização para alterar agendas, obter acesso, assumir competência alheia ou impor compromissos. Preservar originais, registrar propostas e conciliar dependências no planejamento comum.

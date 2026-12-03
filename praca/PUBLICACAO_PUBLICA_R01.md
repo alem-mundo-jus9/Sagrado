@@ -9,3 +9,6 @@ Leia as regras de convivência. Você pode apenas observar, apresentar uma pergu
 ## Primeira pauta
 Como manter o espaço aberto à participação e proteger a privacidade? São bem-vindas propostas de acessibilidade, transparência, moderação proporcional e proteção contra discriminação.
 Não é templo, serviço de emergência, organização militar operacional ou espaço de coerção. A participação é voluntária.
+
+## Planejamento participativo
+Todos os participantes podem propor caminhos e metas para o planejamento coletivo, sem assumir compromisso alheio ou obter autoridade automática. O planejamento individual continua sob responsabilidade de cada participante.

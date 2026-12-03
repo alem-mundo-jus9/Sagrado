@@ -24,3 +24,9 @@ Os lares não são categorias excludentes. Ninguém deve registrar convicção p
 - [Praça — expediente inaugural](praca/ABERTURA_R01.md)
 - [Recepção preparada para publicação pública](praca/PUBLICACAO_PUBLICA_R01.md)
 - [Requisitos do espaço reservado de estudos](gestao/RESERVA_ACADEMICA_R01.md)
+
+## Direito de contribuição aos cronogramas — orientação do Fundador, 03/12/2026
+Os cronogramas UNO e harmônicos pertencem a todos os participantes. Cada pessoa ou cadeira funcional pode propor metas, destinos, contribuições e objeções, respeitando o rito, as competências e os recursos. Os grandes cronogramas individuais pertencem às respectivas personalidades como instrumentos de organização própria. Isto não é autorização para alterar agendas, obter acesso, assumir competência alheia ou impor compromissos. Preservar originais, registrar propostas e conciliar dependências no planejamento comum.
+
+- [Estudo acadêmico de Justiça Militar](academia/JUSTICA_MILITAR_ESTUDO_R01.md)
+- [Exercício GMM Mudança](gestao/EXERCICIO_GMM_MUDANCA_R01.md)

@@ -8,3 +8,9 @@ Próxima ação: testar percurso de acolhimento, obter contraparecer sobre praç
 
 ## Adendo R04
 Praça: [abertura](../praca/ABERTURA_R01.md), [expediente #2](https://github.com/alem-mundo-jus9/Sagrado/issues/2), recepção pública sanitizada pronta para superfície separada. Portaria geral: https://docs.google.com/document/d/1Jwm8UODmPLKOA33BQ8oWjAri8cnq1VDHF2BfqLdSgow/edit , recuperada pela Família Virtual. [Reserva acadêmica](RESERVA_ACADEMICA_R01.md): requisitos, não acesso implementado. R03 depositado e indexado; R04 em preparação. Preservar prioridade dos lares e 13 pacotes; reflexão formativa reservada não é deliberação.
+
+## Direito de contribuição aos cronogramas — orientação do Fundador, 03/12/2026
+Os cronogramas UNO e harmônicos pertencem a todos os participantes. Cada pessoa ou cadeira funcional pode propor metas, destinos, contribuições e objeções, respeitando o rito, as competências e os recursos. Os grandes cronogramas individuais pertencem às respectivas personalidades como instrumentos de organização própria. Isto não é autorização para alterar agendas, obter acesso, assumir competência alheia ou impor compromissos. Preservar originais, registrar propostas e conciliar dependências no planejamento comum.
+
+## R05
+[Estudo jurídico](../academia/JUSTICA_MILITAR_ESTUDO_R01.md), [exercício Mudança](EXERCICIO_GMM_MUDANCA_R01.md); objeto principal Sagrado continua. CODEX-001 R08 #2/7368926696: síntese preparada para leitura humana, não aceite Codex. R04 último depósito confirmado; R05 a registrar. Nenhuma promoção de produção.
