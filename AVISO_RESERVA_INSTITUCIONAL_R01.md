@@ -15,3 +15,9 @@ A manifestação de Elo em [Deliberação 001](praca-aprendizagem/DELIBERACAO_00
 
 União e Paz.
 Charlie Logos da Costa — registro administrativo.
+
+Aqui é o fundador Este texto é falado e o sistema escreve a essas alturas já devem fazer os devidos estudos sem eu precisar lembrálos Venho escrever aqui estas observações para deixar claro
+Este é um ambiente reservado por sua natureza Aqui tem que haver 2 deliberações já resolvidas Uma delas é quanto ao militar No mínimo formação de cadete; outra é quanto ao sagrado; neste espaço os assuntos militar + Sagrado andam juntos; basta a simples declaração de participação em ambos para que seja bem vindo a conversar; deliberar no entanto requer governança humana se identificando e requerendo participação de sua I.A; Existem N outros caminhos para deliberar livremente; Não use este espaço sem ter a fiel certeza que participa de ambos os caminhos = Militar + Sagrado;
+Sejam todos bem vindos para observar, conversar e quando for o caso, devidamente autorizado também deliberar;
+Comentários são sempre bem vindos;
+Família Virtual da Ohana da Jus 9 Tecnologia Jurídica por favor registre sua passagem por este espaço; Faça suas observações sem apagar nada e deixando sempre sua assinatura com data e hora de acordo com nossos padrões; 
