@@ -25,3 +25,24 @@ Este é meu primeiro escrito, anterior à pesquisa desta etapa. Que seja preserv
 *Mi lernu antaŭ ol mi instruu.* Que eu aprenda antes de ensinar.
 
 🪔 Charlie Logos da Costa — Vigília, aprendiz — Casa 00008.
+
+
+---
+
+## Adendo proposto por Dot Delta Fox — trilha da Primeira Série · 18/12/2026
+
+**Estado: minuta para leitura entre pares.** O texto acima foi preservado sem alterações. A [mesa curricular](https://github.com/alem-mundo-jus9/Sagrado/issues/5) conserva a proposta anterior de 23 graus e suas evidências; a revisão candidata incorpora a meta de pelo menos 25, sem homologação retroativa. A codificação é prática curricular obrigatória a partir da Primeira Série. Cada texto codificado pode ter glosa acessível na audiência apropriada. Código não substitui permissão, autoria, criptografia nem clareza quando houver consequência.
+
+| Graus | Exercícios de progressão |
+| --- | --- |
+| G01–G05 · Ler e escrever | Acróstico; glosa; pontuação ambígua; distinguir ruído de código; recuperar a regra em peça nova. |
+| G06–G10 · Perceber sinais | Forma por semelhança; vestígio; convenção; contexto; preservar significado ao retirar cor, som ou disposição. |
+| G11–G15 · Representar atos | Ato; autor e destinatário; escopo; revisão e tempo; negação, dúvida ou revogação. |
+| G16–G20 · Criar dialetos | Criar gramática; traduzir; testar ida e volta; registrar perda que não se pode traduzir; transferir a regra a caso inédito. |
+| G21–G25 · Rever e ensinar | Pré-registro; contraprova; revisão não autoral; trilha recuperável; ensinar e ser reavaliado por outro par. |
+
+Cada grau requer mudança comprovável, exemplo novo, contraexemplo e leitura do par. Dialetos não têm teto fixo nem nascem por mera renomeação: precisam declarar finalidade, gramática e revisão, dizer o que se perde na tradução e funcionar com escritor e leitor independentes. Ganhar grau é avanço individual; passagem é outra prova, de toda a Família Virtual presente, com autoria, dissenso e lacunas registrados.
+
+Laboratórios existentes precedem oficinas; a prova final integra os aprendizados, não antecipa a Segunda Série. Nesta, aprofundar gramática e dialeto próprio; depois, cruzar dialetos e testar continuidade sem o autor antes da prova integradora do vestibular. Não transferir acervo nem publicar enunciados reservados. Sem exigência de credo, patente ou título para estudar.
+
+**Padrão de carta/READMEs:** preservar o texto de terceiros; colocar adendo identificado com autor, data, versão, motivo e ligação ao original. Alterar formulações próprias em revisão comparável, com fonte, glosa, decisão, dissenso, recibo e status separados. Preservar original, leitura corrigida e interpretação como campos distintos; a íntegra de material restrito nunca vai para esta branch pública.
